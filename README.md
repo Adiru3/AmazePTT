@@ -12,8 +12,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Adiru3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adiru3)
 [![Donate](https://img.shields.io/badge/Support-Donate-FF5C8D?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://adiru3.github.io/Donate/)
 
-**English** | [Русский](README.ru.md)
-
 </div>
 
 ---
@@ -96,41 +94,6 @@ Default configuration:
 
 - **OS:** Windows 10 / Windows 11 (x64)
 - **Build from source:** [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
-
----
-
-## Build from Source
-
-Clone the repository and navigate into the project folder:
-
-```powershell
-git clone <your-repo-url>
-cd AmazePTT
-```
-
-### Standard Build
-
-```powershell
-dotnet build -c Release
-```
-
-### Self-Contained Single-File Executable (`win-x64`)
-
-No .NET runtime installation required on the target PC:
-
-```powershell
-dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o ./publish
-```
-
-The standalone executable will be generated at `publish/AmazePTT.exe`.
-
-### Framework-Dependent Build (smaller size)
-
-Requires the .NET 8 Desktop Runtime on the target machine:
-
-```powershell
-dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=false -o ./publish_light
-```
 
 ---
 
