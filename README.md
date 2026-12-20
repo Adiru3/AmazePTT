@@ -20,6 +20,8 @@
 
 ## Overview
 
+<img width="417" height="646" alt="image" src="https://github.com/user-attachments/assets/560f8721-07bd-4ff7-b718-363d9a89ca65" />
+
 **AmazePTT** is a lightweight desktop utility built with **C# / WPF (.NET 8)** and **NAudio** that gives you reliable, system-wide **Push-to-Talk (PTT)** control for any Windows microphone — even while playing fullscreen games.
 
 Unlike app-specific voice chat bindings, AmazePTT controls your Windows audio capture endpoint directly using low-level Win32 hooks, keeping your microphone muted until you hold any of your assigned hotkeys.
