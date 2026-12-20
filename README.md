@@ -131,8 +131,7 @@ AmazePTT/
 ├── .gitattributes
 ├── .gitignore
 ├── LICENSE
-├── README.md
-└── README.ru.md
+└── README.md
 ```
 
 ---
